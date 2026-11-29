@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:27:33.135Z",
+ "updated": "2026-11-29T19:53:46.889Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-11-29T11:27:29.741Z",
-   "changed": "2026-11-28T19:30:00.946Z",
+   "checked": "2026-11-29T19:53:42.651Z",
+   "changed": "2026-11-29T19:53:42.651Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -18,80 +18,80 @@
     {
      "rank": 1,
      "name": "Arsenal",
-     "played": 11,
-     "points": 28
+     "played": 12,
+     "points": 29
     },
     {
      "rank": 2,
-     "name": "Brighton & Hove Albion",
-     "played": 11,
-     "points": 22
+     "name": "Manchester City",
+     "played": 12,
+     "points": 23
     },
     {
      "rank": 3,
-     "name": "Manchester City",
-     "played": 11,
+     "name": "Brighton & Hove Albion",
+     "played": 12,
      "points": 22
     },
     {
      "rank": 4,
      "name": "Liverpool",
-     "played": 11,
-     "points": 21
+     "played": 12,
+     "points": 22
     },
     {
      "rank": 5,
+     "name": "AFC Bournemouth",
+     "played": 12,
+     "points": 21
+    },
+    {
+     "rank": 6,
      "name": "Brentford",
      "played": 12,
      "points": 20
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Leeds United",
      "played": 12,
      "points": 20
     },
     {
-     "rank": 7,
-     "name": "AFC Bournemouth",
-     "played": 11,
+     "rank": 8,
+     "name": "Tottenham Hotspur",
+     "played": 12,
      "points": 18
     },
     {
-     "rank": 8,
+     "rank": 9,
+     "name": "Hull City",
+     "played": 12,
+     "points": 17
+    },
+    {
+     "rank": 10,
+     "name": "Everton",
+     "played": 12,
+     "points": 17
+    },
+    {
+     "rank": 11,
      "name": "Chelsea",
      "played": 12,
      "points": 16
     },
     {
-     "rank": 9,
-     "name": "Everton",
-     "played": 11,
+     "rank": 12,
+     "name": "Newcastle United",
+     "played": 12,
      "points": 16
     },
     {
-     "rank": 10,
-     "name": "Tottenham Hotspur",
-     "played": 11,
-     "points": 15
-    },
-    {
-     "rank": 11,
+     "rank": 13,
      "name": "Aston Villa",
      "played": 12,
      "points": 15
-    },
-    {
-     "rank": 12,
-     "name": "Hull City",
-     "played": 11,
-     "points": 14
-    },
-    {
-     "rank": 13,
-     "name": "Newcastle United",
-     "played": 11,
-     "points": 13
     },
     {
      "rank": 14,
@@ -114,13 +114,13 @@
     {
      "rank": 17,
      "name": "Fulham",
-     "played": 11,
+     "played": 12,
      "points": 11
     },
     {
      "rank": 18,
      "name": "Sunderland",
-     "played": 11,
+     "played": 12,
      "points": 9
     },
     {
@@ -132,7 +132,7 @@
     {
      "rank": 20,
      "name": "Crystal Palace",
-     "played": 11,
+     "played": 12,
      "points": 7
     }
    ]
@@ -140,8 +140,8 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-11-29T11:27:30.123Z",
-   "changed": "2026-11-28T19:30:01.348Z",
+   "checked": "2026-11-29T19:53:43.088Z",
+   "changed": "2026-11-29T19:53:43.088Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
    "latestMatch": null,
@@ -186,32 +186,32 @@
     },
     {
      "rank": 7,
+     "name": "Swansea City",
+     "played": 18,
+     "points": 30
+    },
+    {
+     "rank": 8,
      "name": "Queens Park Rangers",
      "played": 18,
      "points": 29
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Blackburn Rovers",
      "played": 18,
      "points": 28
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "West Ham United",
      "played": 18,
      "points": 27
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "Sheffield United",
      "played": 18,
-     "points": 27
-    },
-    {
-     "rank": 11,
-     "name": "Swansea City",
-     "played": 17,
      "points": 27
     },
     {
@@ -252,13 +252,13 @@
     },
     {
      "rank": 18,
-     "name": "Cardiff City",
-     "played": 17,
+     "name": "Millwall",
+     "played": 18,
      "points": 18
     },
     {
      "rank": 19,
-     "name": "Millwall",
+     "name": "Cardiff City",
      "played": 18,
      "points": 18
     },
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-11-29T11:27:30.503Z",
+   "checked": "2026-11-29T19:53:43.562Z",
    "changed": "2026-11-28T19:30:01.863Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-11-29T11:27:30.866Z",
+   "checked": "2026-11-29T19:53:44.090Z",
    "changed": "2026-11-28T19:30:02.328Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-11-29T11:27:31.217Z",
+   "checked": "2026-11-29T19:53:44.670Z",
    "changed": "2026-11-29T01:50:27.892Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-11-29T11:27:31.593Z",
+   "checked": "2026-11-29T19:53:45.121Z",
    "changed": "2026-11-21T18:39:40.020Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-11-29T11:27:32.244Z",
+   "checked": "2026-11-29T19:53:45.856Z",
    "changed": "2026-11-22T00:54:56.132Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-11-29T11:27:32.811Z",
+   "checked": "2026-11-29T19:53:46.462Z",
    "changed": "2026-11-21T18:39:41.255Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
