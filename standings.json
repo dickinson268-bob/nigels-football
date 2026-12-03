@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:06:56.498Z",
+ "updated": "2026-12-03T01:33:35.618Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-02T01:06:52.099Z",
-   "changed": "2026-12-02T01:06:52.099Z",
+   "checked": "2026-12-03T01:33:31.002Z",
+   "changed": "2026-12-03T01:33:31.002Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -18,80 +18,80 @@
     {
      "rank": 1,
      "name": "Arsenal",
-     "played": 12,
-     "points": 29
+     "played": 13,
+     "points": 30
     },
     {
      "rank": 2,
      "name": "Manchester City",
-     "played": 12,
-     "points": 23
+     "played": 13,
+     "points": 26
     },
     {
      "rank": 3,
-     "name": "Brighton & Hove Albion",
-     "played": 12,
-     "points": 22
+     "name": "Liverpool",
+     "played": 13,
+     "points": 25
     },
     {
      "rank": 4,
-     "name": "Liverpool",
-     "played": 12,
-     "points": 22
+     "name": "Brighton & Hove Albion",
+     "played": 13,
+     "points": 23
     },
     {
      "rank": 5,
      "name": "AFC Bournemouth",
-     "played": 12,
-     "points": 21
+     "played": 13,
+     "points": 22
     },
     {
      "rank": 6,
      "name": "Brentford",
-     "played": 12,
-     "points": 20
+     "played": 13,
+     "points": 21
     },
     {
      "rank": 7,
      "name": "Leeds United",
-     "played": 12,
+     "played": 13,
      "points": 20
     },
     {
      "rank": 8,
+     "name": "Chelsea",
+     "played": 13,
+     "points": 19
+    },
+    {
+     "rank": 9,
+     "name": "Newcastle United",
+     "played": 13,
+     "points": 19
+    },
+    {
+     "rank": 10,
+     "name": "Hull City",
+     "played": 13,
+     "points": 18
+    },
+    {
+     "rank": 11,
      "name": "Tottenham Hotspur",
      "played": 12,
      "points": 18
     },
     {
-     "rank": 9,
-     "name": "Hull City",
-     "played": 12,
-     "points": 17
-    },
-    {
-     "rank": 10,
-     "name": "Everton",
-     "played": 12,
-     "points": 17
-    },
-    {
-     "rank": 11,
-     "name": "Chelsea",
-     "played": 12,
-     "points": 16
-    },
-    {
      "rank": 12,
-     "name": "Newcastle United",
-     "played": 12,
-     "points": 16
+     "name": "Aston Villa",
+     "played": 13,
+     "points": 18
     },
     {
      "rank": 13,
-     "name": "Aston Villa",
-     "played": 12,
-     "points": 15
+     "name": "Everton",
+     "played": 13,
+     "points": 17
     },
     {
      "rank": 14,
@@ -102,8 +102,8 @@
     {
      "rank": 15,
      "name": "Nottingham Forest",
-     "played": 12,
-     "points": 12
+     "played": 13,
+     "points": 13
     },
     {
      "rank": 16,
@@ -120,19 +120,19 @@
     {
      "rank": 18,
      "name": "Sunderland",
-     "played": 12,
+     "played": 13,
      "points": 9
     },
     {
      "rank": 19,
      "name": "Manchester United",
-     "played": 12,
+     "played": 13,
      "points": 8
     },
     {
      "rank": 20,
      "name": "Crystal Palace",
-     "played": 12,
+     "played": 13,
      "points": 7
     }
    ]
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-02T01:06:52.588Z",
+   "checked": "2026-12-03T01:33:31.679Z",
    "changed": "2026-11-29T19:53:43.088Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-02T01:06:53.210Z",
+   "checked": "2026-12-03T01:33:32.306Z",
    "changed": "2026-12-02T01:06:53.210Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-02T01:06:53.751Z",
+   "checked": "2026-12-03T01:33:33.024Z",
    "changed": "2026-12-02T01:06:53.751Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-02T01:06:54.246Z",
+   "checked": "2026-12-03T01:33:33.531Z",
    "changed": "2026-11-29T01:50:27.892Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-02T01:06:54.665Z",
+   "checked": "2026-12-03T01:33:33.963Z",
    "changed": "2026-12-02T01:06:54.665Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-02T01:06:55.474Z",
+   "checked": "2026-12-03T01:33:34.695Z",
    "changed": "2026-11-22T00:54:56.132Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-02T01:06:56.133Z",
+   "checked": "2026-12-03T01:33:35.249Z",
    "changed": "2026-11-21T18:39:41.255Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
