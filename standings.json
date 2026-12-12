@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:51:01.641Z",
+ "updated": "2026-12-12T02:06:55.366Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-11T08:50:57.473Z",
+   "checked": "2026-12-12T02:06:51.477Z",
    "changed": "2026-12-06T23:53:26.836Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,8 +140,8 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-11T08:50:58.021Z",
-   "changed": "2026-12-10T02:20:14.331Z",
+   "checked": "2026-12-12T02:06:51.883Z",
+   "changed": "2026-12-12T02:06:51.883Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
    "latestMatch": null,
@@ -192,51 +192,51 @@
     },
     {
      "rank": 8,
+     "name": "Bolton Wanderers",
+     "played": 21,
+     "points": 30
+    },
+    {
+     "rank": 9,
      "name": "Sheffield United",
      "played": 20,
      "points": 29
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Queens Park Rangers",
      "played": 20,
      "points": 29
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "Wrexham",
-     "played": 20,
+     "played": 21,
      "points": 29
     },
     {
-     "rank": 11,
+     "rank": 12,
      "name": "Portsmouth",
      "played": 20,
      "points": 29
     },
     {
-     "rank": 12,
+     "rank": 13,
      "name": "Blackburn Rovers",
      "played": 20,
      "points": 29
     },
     {
-     "rank": 13,
+     "rank": 14,
      "name": "West Ham United",
      "played": 20,
      "points": 28
     },
     {
-     "rank": 14,
+     "rank": 15,
      "name": "Norwich City",
      "played": 20,
      "points": 28
-    },
-    {
-     "rank": 15,
-     "name": "Bolton Wanderers",
-     "played": 20,
-     "points": 27
     },
     {
      "rank": 16,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-11T08:50:58.441Z",
+   "checked": "2026-12-12T02:06:52.334Z",
    "changed": "2026-12-11T08:50:58.441Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-11T08:50:58.859Z",
+   "checked": "2026-12-12T02:06:52.799Z",
    "changed": "2026-12-05T23:48:12.336Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-11T08:50:59.382Z",
+   "checked": "2026-12-12T02:06:53.240Z",
    "changed": "2026-12-10T02:20:15.632Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,8 +768,8 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-11T08:50:59.918Z",
-   "changed": "2026-12-05T23:48:13.492Z",
+   "checked": "2026-12-12T02:06:53.673Z",
+   "changed": "2026-12-12T02:06:53.673Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
    "latestMatch": null,
@@ -779,8 +779,8 @@
     {
      "rank": 1,
      "name": "Partick Thistle",
-     "played": 17,
-     "points": 35
+     "played": 18,
+     "points": 38
     },
     {
      "rank": 2,
@@ -815,7 +815,7 @@
     {
      "rank": 7,
      "name": "Arbroath",
-     "played": 17,
+     "played": 18,
      "points": 20
     },
     {
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-11T08:51:00.619Z",
+   "checked": "2026-12-12T02:06:54.343Z",
    "changed": "2026-12-05T23:48:14.352Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-11T08:51:01.272Z",
+   "checked": "2026-12-12T02:06:55.016Z",
    "changed": "2026-12-05T23:48:14.977Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
