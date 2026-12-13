@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:41:58.098Z",
+ "updated": "2026-12-13T07:17:40.821Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-12T17:41:53.925Z",
-   "changed": "2026-12-12T17:41:53.925Z",
+   "checked": "2026-12-13T07:17:36.752Z",
+   "changed": "2026-12-13T07:17:36.752Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -24,8 +24,8 @@
     {
      "rank": 2,
      "name": "Manchester City",
-     "played": 14,
-     "points": 27
+     "played": 15,
+     "points": 28
     },
     {
      "rank": 3,
@@ -54,8 +54,8 @@
     {
      "rank": 7,
      "name": "Chelsea",
-     "played": 14,
-     "points": 22
+     "played": 15,
+     "points": 23
     },
     {
      "rank": 8,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-12T17:41:54.400Z",
+   "checked": "2026-12-13T07:17:37.148Z",
    "changed": "2026-12-12T17:41:54.400Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-12T17:41:54.853Z",
+   "checked": "2026-12-13T07:17:37.572Z",
    "changed": "2026-12-12T17:41:54.853Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-12T17:41:55.297Z",
+   "checked": "2026-12-13T07:17:38.062Z",
    "changed": "2026-12-12T17:41:55.297Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-12T17:41:55.842Z",
+   "checked": "2026-12-13T07:17:38.483Z",
    "changed": "2026-12-10T02:20:15.632Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-12T17:41:56.335Z",
+   "checked": "2026-12-13T07:17:38.922Z",
    "changed": "2026-12-12T17:41:56.335Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,13 +841,13 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-12T17:41:56.993Z",
-   "changed": "2026-12-12T17:41:56.993Z",
+   "checked": "2026-12-13T07:17:39.784Z",
+   "changed": "2026-12-13T07:17:39.784Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "12/12/2026 17:30",
+   "sourceUpdated": "12/12/2026 19:20",
    "teams": [
     {
      "rank": 1,
@@ -865,17 +865,17 @@
     },
     {
      "rank": 3,
-     "name": "Airdrieonians",
-     "played": 18,
-     "gd": -1,
+     "name": "East Kilbride",
+     "played": 17,
+     "gd": 10,
      "points": 28
     },
     {
      "rank": 4,
-     "name": "East Kilbride",
-     "played": 17,
-     "gd": 7,
-     "points": 26
+     "name": "Airdrieonians",
+     "played": 18,
+     "gd": -1,
+     "points": 28
     },
     {
      "rank": 5,
@@ -895,8 +895,8 @@
      "rank": 7,
      "name": "East Fife",
      "played": 18,
-     "gd": -7,
-     "points": 19
+     "gd": -10,
+     "points": 18
     },
     {
      "rank": 8,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-12T17:41:57.697Z",
+   "checked": "2026-12-13T07:17:40.440Z",
    "changed": "2026-12-12T17:41:57.697Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
