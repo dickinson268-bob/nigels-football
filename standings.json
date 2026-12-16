@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:14:14.361Z",
+ "updated": "2026-12-16T08:21:24.679Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-15T15:14:10.045Z",
+   "checked": "2026-12-16T08:21:20.555Z",
    "changed": "2026-12-15T15:14:10.045Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-15T15:14:10.516Z",
+   "checked": "2026-12-16T08:21:20.970Z",
    "changed": "2026-12-14T00:29:20.619Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,8 +297,8 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-15T15:14:10.938Z",
-   "changed": "2026-12-12T17:41:54.853Z",
+   "checked": "2026-12-16T08:21:21.436Z",
+   "changed": "2026-12-16T08:21:21.436Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
    "latestMatch": null,
@@ -314,7 +314,7 @@
     {
      "rank": 2,
      "name": "Oxford United",
-     "played": 18,
+     "played": 19,
      "points": 37
     },
     {
@@ -350,8 +350,8 @@
     {
      "rank": 8,
      "name": "Milton Keynes Dons",
-     "played": 18,
-     "points": 27
+     "played": 19,
+     "points": 28
     },
     {
      "rank": 9,
@@ -391,44 +391,44 @@
     },
     {
      "rank": 15,
+     "name": "Notts County",
+     "played": 17,
+     "points": 22
+    },
+    {
+     "rank": 16,
      "name": "Wigan Athletic",
      "played": 19,
      "points": 22
     },
     {
-     "rank": 16,
+     "rank": 17,
      "name": "Burton Albion",
      "played": 19,
      "points": 21
     },
     {
-     "rank": 17,
+     "rank": 18,
      "name": "Mansfield Town",
      "played": 17,
      "points": 20
     },
     {
-     "rank": 18,
+     "rank": 19,
+     "name": "Doncaster Rovers",
+     "played": 18,
+     "points": 20
+    },
+    {
+     "rank": 20,
      "name": "AFC Wimbledon",
      "played": 18,
      "points": 20
     },
     {
-     "rank": 19,
-     "name": "Notts County",
-     "played": 16,
-     "points": 19
-    },
-    {
-     "rank": 20,
-     "name": "Doncaster Rovers",
-     "played": 17,
-     "points": 17
-    },
-    {
      "rank": 21,
      "name": "Peterborough United",
-     "played": 18,
+     "played": 19,
      "points": 15
     },
     {
@@ -446,16 +446,16 @@
     {
      "rank": 24,
      "name": "Barnsley",
-     "played": 18,
-     "points": 11
+     "played": 19,
+     "points": 12
     }
    ]
   },
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-15T15:14:11.377Z",
-   "changed": "2026-12-12T17:41:55.297Z",
+   "checked": "2026-12-16T08:21:21.867Z",
+   "changed": "2026-12-16T08:21:21.867Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
    "latestMatch": null,
@@ -501,7 +501,7 @@
     {
      "rank": 7,
      "name": "Port Vale",
-     "played": 18,
+     "played": 19,
      "points": 28
     },
     {
@@ -554,45 +554,45 @@
     },
     {
      "rank": 16,
-     "name": "Rochdale",
+     "name": "Colchester United",
      "played": 19,
      "points": 21
     },
     {
      "rank": 17,
-     "name": "Shrewsbury Town",
+     "name": "Rochdale",
      "played": 19,
      "points": 21
     },
     {
      "rank": 18,
+     "name": "Shrewsbury Town",
+     "played": 19,
+     "points": 21
+    },
+    {
+     "rank": 19,
      "name": "Oldham Athletic",
      "played": 19,
      "points": 20
     },
     {
-     "rank": 19,
+     "rank": 20,
      "name": "Bristol Rovers",
      "played": 19,
      "points": 20
     },
     {
-     "rank": 20,
+     "rank": 21,
      "name": "Northampton Town",
      "played": 19,
      "points": 19
     },
     {
-     "rank": 21,
+     "rank": 22,
      "name": "Swindon Town",
      "played": 19,
      "points": 19
-    },
-    {
-     "rank": 22,
-     "name": "Colchester United",
-     "played": 18,
-     "points": 18
     },
     {
      "rank": 23,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-15T15:14:12.004Z",
+   "checked": "2026-12-16T08:21:22.326Z",
    "changed": "2026-12-10T02:20:15.632Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,8 +768,8 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-15T15:14:12.467Z",
-   "changed": "2026-12-12T17:41:56.335Z",
+   "checked": "2026-12-16T08:21:22.763Z",
+   "changed": "2026-12-16T08:21:22.763Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
    "latestMatch": null,
@@ -785,8 +785,8 @@
     {
      "rank": 2,
      "name": "Dunfermline Athletic",
-     "played": 17,
-     "points": 32
+     "played": 18,
+     "points": 35
     },
     {
      "rank": 3,
@@ -827,7 +827,7 @@
     {
      "rank": 9,
      "name": "Greenock Morton",
-     "played": 16,
+     "played": 17,
      "points": 16
     },
     {
@@ -841,13 +841,13 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-15T15:14:13.288Z",
-   "changed": "2026-12-13T07:17:39.784Z",
+   "checked": "2026-12-16T08:21:23.679Z",
+   "changed": "2026-12-16T08:21:23.679Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "14/12/2026 13:19",
+   "sourceUpdated": "15/12/2026 21:41",
    "teams": [
     {
      "rank": 1,
@@ -866,9 +866,9 @@
     {
      "rank": 3,
      "name": "East Kilbride",
-     "played": 17,
-     "gd": 10,
-     "points": 28
+     "played": 18,
+     "gd": 11,
+     "points": 31
     },
     {
      "rank": 4,
@@ -887,8 +887,8 @@
     {
      "rank": 6,
      "name": "Cove Rangers",
-     "played": 17,
-     "gd": -3,
+     "played": 18,
+     "gd": -4,
      "points": 19
     },
     {
@@ -924,13 +924,13 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-15T15:14:13.982Z",
-   "changed": "2026-12-12T17:41:57.697Z",
+   "checked": "2026-12-16T08:21:24.305Z",
+   "changed": "2026-12-16T08:21:24.305Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "14/12/2026 13:41",
+   "sourceUpdated": "15/12/2026 21:35",
    "teams": [
     {
      "rank": 1,
@@ -963,9 +963,9 @@
     {
      "rank": 5,
      "name": "The Spartans",
-     "played": 16,
-     "gd": 3,
-     "points": 21
+     "played": 17,
+     "gd": 4,
+     "points": 24
     },
     {
      "rank": 6,
@@ -984,8 +984,8 @@
     {
      "rank": 8,
      "name": "Dumbarton",
-     "played": 16,
-     "gd": -12,
+     "played": 17,
+     "gd": -13,
      "points": 17
     },
     {
