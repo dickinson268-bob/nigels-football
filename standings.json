@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:28:11.814Z",
+ "updated": "2026-12-18T21:33:31.745Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-18T17:28:08.120Z",
+   "checked": "2026-12-18T21:33:27.726Z",
    "changed": "2026-12-15T15:14:10.045Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-18T17:28:08.523Z",
+   "checked": "2026-12-18T21:33:28.180Z",
    "changed": "2026-12-14T00:29:20.619Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-18T17:28:08.962Z",
+   "checked": "2026-12-18T21:33:28.635Z",
    "changed": "2026-12-16T08:21:21.436Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-18T17:28:09.358Z",
+   "checked": "2026-12-18T21:33:29.105Z",
    "changed": "2026-12-18T03:51:09.627Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-18T17:28:09.746Z",
+   "checked": "2026-12-18T21:33:29.551Z",
    "changed": "2026-12-10T02:20:15.632Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,8 +768,8 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-18T17:28:10.152Z",
-   "changed": "2026-12-16T08:21:22.763Z",
+   "checked": "2026-12-18T21:33:30.056Z",
+   "changed": "2026-12-18T21:33:30.056Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
    "latestMatch": null,
@@ -809,8 +809,8 @@
     {
      "rank": 6,
      "name": "Raith Rovers",
-     "played": 18,
-     "points": 25
+     "played": 19,
+     "points": 26
     },
     {
      "rank": 7,
@@ -833,15 +833,15 @@
     {
      "rank": 10,
      "name": "Queen's Park",
-     "played": 18,
-     "points": 7
+     "played": 19,
+     "points": 8
     }
    ]
   },
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-18T17:28:10.795Z",
+   "checked": "2026-12-18T21:33:30.731Z",
    "changed": "2026-12-16T08:21:23.679Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-18T17:28:11.411Z",
+   "checked": "2026-12-18T21:33:31.371Z",
    "changed": "2026-12-16T08:21:24.305Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
