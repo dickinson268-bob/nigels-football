@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:33:31.745Z",
+ "updated": "2026-12-19T03:47:07.818Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-18T21:33:27.726Z",
+   "checked": "2026-12-19T03:47:02.544Z",
    "changed": "2026-12-15T15:14:10.045Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,8 +140,8 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-18T21:33:28.180Z",
-   "changed": "2026-12-14T00:29:20.619Z",
+   "checked": "2026-12-19T03:47:03.035Z",
+   "changed": "2026-12-19T03:47:03.035Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
    "latestMatch": null,
@@ -162,15 +162,15 @@
     },
     {
      "rank": 3,
-     "name": "Stoke City",
-     "played": 21,
-     "points": 41
+     "name": "West Bromwich Albion",
+     "played": 22,
+     "points": 42
     },
     {
      "rank": 4,
-     "name": "West Bromwich Albion",
+     "name": "Stoke City",
      "played": 21,
-     "points": 39
+     "points": 41
     },
     {
      "rank": 5,
@@ -193,7 +193,7 @@
     {
      "rank": 8,
      "name": "Sheffield United",
-     "played": 21,
+     "played": 22,
      "points": 32
     },
     {
@@ -297,8 +297,8 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-18T21:33:28.635Z",
-   "changed": "2026-12-16T08:21:21.436Z",
+   "checked": "2026-12-19T03:47:03.753Z",
+   "changed": "2026-12-19T03:47:03.753Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
    "latestMatch": null,
@@ -337,32 +337,32 @@
     },
     {
      "rank": 6,
+     "name": "Cambridge United",
+     "played": 19,
+     "points": 30
+    },
+    {
+     "rank": 7,
      "name": "Leicester City",
      "played": 18,
      "points": 29
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Reading",
      "played": 19,
      "points": 28
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Milton Keynes Dons",
      "played": 19,
      "points": 28
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Sheffield Wednesday",
      "played": 19,
-     "points": 27
-    },
-    {
-     "rank": 10,
-     "name": "Cambridge United",
-     "played": 18,
      "points": 27
     },
     {
@@ -386,7 +386,7 @@
     {
      "rank": 14,
      "name": "Stevenage",
-     "played": 17,
+     "played": 18,
      "points": 22
     },
     {
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-18T21:33:29.105Z",
+   "checked": "2026-12-19T03:47:05.114Z",
    "changed": "2026-12-18T03:51:09.627Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,8 +611,8 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-18T21:33:29.551Z",
-   "changed": "2026-12-10T02:20:15.632Z",
+   "checked": "2026-12-19T03:47:05.532Z",
+   "changed": "2026-12-19T03:47:05.532Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
    "latestMatch": null,
@@ -628,7 +628,7 @@
     {
      "rank": 2,
      "name": "Southend United",
-     "played": 22,
+     "played": 23,
      "points": 42
     },
     {
@@ -639,32 +639,32 @@
     },
     {
      "rank": 4,
+     "name": "AFC Fylde",
+     "played": 22,
+     "points": 39
+    },
+    {
+     "rank": 5,
      "name": "Carlisle United",
      "played": 21,
      "points": 38
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Barrow",
      "played": 20,
      "points": 37
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Yeovil Town",
      "played": 21,
      "points": 36
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Worthing",
      "played": 22,
-     "points": 36
-    },
-    {
-     "rank": 8,
-     "name": "AFC Fylde",
-     "played": 21,
      "points": 36
     },
     {
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-18T21:33:30.056Z",
+   "checked": "2026-12-19T03:47:05.959Z",
    "changed": "2026-12-18T21:33:30.056Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-18T21:33:30.731Z",
+   "checked": "2026-12-19T03:47:06.648Z",
    "changed": "2026-12-16T08:21:23.679Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-18T21:33:31.371Z",
+   "checked": "2026-12-19T03:47:07.463Z",
    "changed": "2026-12-16T08:21:24.305Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
