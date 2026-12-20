@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:46:45.469Z",
+ "updated": "2026-12-20T21:03:00.256Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-20T16:46:41.518Z",
-   "changed": "2026-12-20T16:46:41.518Z",
+   "checked": "2026-12-20T21:02:56.337Z",
+   "changed": "2026-12-20T21:02:56.337Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -18,8 +18,8 @@
     {
      "rank": 1,
      "name": "Arsenal",
-     "played": 15,
-     "points": 34
+     "played": 16,
+     "points": 37
     },
     {
      "rank": 2,
@@ -132,7 +132,7 @@
     {
      "rank": 20,
      "name": "Manchester United",
-     "played": 15,
+     "played": 16,
      "points": 11
     }
    ]
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-20T16:46:41.962Z",
+   "checked": "2026-12-20T21:02:56.780Z",
    "changed": "2026-12-19T20:51:21.451Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-20T16:46:42.463Z",
+   "checked": "2026-12-20T21:02:57.197Z",
    "changed": "2026-12-19T20:51:21.927Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-20T16:46:42.875Z",
+   "checked": "2026-12-20T21:02:57.655Z",
    "changed": "2026-12-20T16:46:42.875Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,8 +611,8 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-20T16:46:43.297Z",
-   "changed": "2026-12-20T16:46:43.297Z",
+   "checked": "2026-12-20T21:02:58.091Z",
+   "changed": "2026-12-20T21:02:58.091Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
    "latestMatch": null,
@@ -633,33 +633,33 @@
     },
     {
      "rank": 3,
+     "name": "Carlisle United",
+     "played": 22,
+     "points": 41
+    },
+    {
+     "rank": 4,
      "name": "Harrogate Town",
      "played": 22,
      "points": 40
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Yeovil Town",
      "played": 22,
      "points": 39
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Worthing",
      "played": 23,
      "points": 39
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "AFC Fylde",
      "played": 22,
      "points": 39
-    },
-    {
-     "rank": 7,
-     "name": "Carlisle United",
-     "played": 21,
-     "points": 38
     },
     {
      "rank": 8,
@@ -688,7 +688,7 @@
     {
      "rank": 12,
      "name": "Aldershot Town",
-     "played": 22,
+     "played": 23,
      "points": 30
     },
     {
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-20T16:46:43.745Z",
+   "checked": "2026-12-20T21:02:58.515Z",
    "changed": "2026-12-19T20:51:23.305Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-20T16:46:44.406Z",
+   "checked": "2026-12-20T21:02:59.180Z",
    "changed": "2026-12-19T16:29:10.673Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-20T16:46:45.090Z",
+   "checked": "2026-12-20T21:02:59.874Z",
    "changed": "2026-12-19T20:51:24.607Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
