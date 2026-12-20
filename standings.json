@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:36:09.534Z",
+ "updated": "2026-12-20T16:46:45.469Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-20T11:36:05.551Z",
-   "changed": "2026-12-19T20:51:21.031Z",
+   "checked": "2026-12-20T16:46:41.518Z",
+   "changed": "2026-12-20T16:46:41.518Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -29,15 +29,15 @@
     },
     {
      "rank": 3,
-     "name": "Liverpool",
+     "name": "Brighton & Hove Albion",
      "played": 16,
-     "points": 29
+     "points": 30
     },
     {
      "rank": 4,
-     "name": "Brighton & Hove Albion",
-     "played": 15,
-     "points": 27
+     "name": "Liverpool",
+     "played": 16,
+     "points": 29
     },
     {
      "rank": 5,
@@ -89,49 +89,49 @@
     },
     {
      "rank": 13,
-     "name": "Everton",
-     "played": 15,
+     "name": "Nottingham Forest",
+     "played": 16,
      "points": 18
     },
     {
      "rank": 14,
+     "name": "Everton",
+     "played": 16,
+     "points": 18
+    },
+    {
+     "rank": 15,
      "name": "Coventry City",
      "played": 16,
      "points": 16
     },
     {
-     "rank": 15,
-     "name": "Nottingham Forest",
-     "played": 15,
-     "points": 15
+     "rank": 16,
+     "name": "Sunderland",
+     "played": 16,
+     "points": 14
     },
     {
-     "rank": 16,
+     "rank": 17,
      "name": "Fulham",
      "played": 16,
      "points": 13
     },
     {
-     "rank": 17,
-     "name": "Sunderland",
-     "played": 15,
-     "points": 13
-    },
-    {
      "rank": 18,
-     "name": "Ipswich Town",
-     "played": 15,
+     "name": "Crystal Palace",
+     "played": 16,
      "points": 12
     },
     {
      "rank": 19,
-     "name": "Manchester United",
-     "played": 15,
-     "points": 11
+     "name": "Ipswich Town",
+     "played": 16,
+     "points": 12
     },
     {
      "rank": 20,
-     "name": "Crystal Palace",
+     "name": "Manchester United",
      "played": 15,
      "points": 11
     }
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-20T11:36:05.994Z",
+   "checked": "2026-12-20T16:46:41.962Z",
    "changed": "2026-12-19T20:51:21.451Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-20T11:36:06.481Z",
+   "checked": "2026-12-20T16:46:42.463Z",
    "changed": "2026-12-19T20:51:21.927Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,8 +454,8 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-20T11:36:06.917Z",
-   "changed": "2026-12-19T20:51:22.390Z",
+   "checked": "2026-12-20T16:46:42.875Z",
+   "changed": "2026-12-20T16:46:42.875Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
    "latestMatch": null,
@@ -512,32 +512,32 @@
     },
     {
      "rank": 9,
-     "name": "Gillingham",
+     "name": "Fleetwood Town",
      "played": 20,
      "points": 30
     },
     {
      "rank": 10,
+     "name": "Gillingham",
+     "played": 20,
+     "points": 30
+    },
+    {
+     "rank": 11,
      "name": "Exeter City",
      "played": 20,
      "points": 28
     },
     {
-     "rank": 11,
+     "rank": 12,
      "name": "Crewe Alexandra",
      "played": 20,
      "points": 28
     },
     {
-     "rank": 12,
+     "rank": 13,
      "name": "Accrington Stanley",
      "played": 20,
-     "points": 27
-    },
-    {
-     "rank": 13,
-     "name": "Fleetwood Town",
-     "played": 19,
      "points": 27
     },
     {
@@ -567,7 +567,7 @@
     {
      "rank": 18,
      "name": "Colchester United",
-     "played": 19,
+     "played": 20,
      "points": 21
     },
     {
@@ -611,8 +611,8 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-20T11:36:07.358Z",
-   "changed": "2026-12-19T23:42:25.262Z",
+   "checked": "2026-12-20T16:46:43.297Z",
+   "changed": "2026-12-20T16:46:43.297Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
    "latestMatch": null,
@@ -664,8 +664,8 @@
     {
      "rank": 8,
      "name": "Barrow",
-     "played": 20,
-     "points": 37
+     "played": 21,
+     "points": 38
     },
     {
      "rank": 9,
@@ -676,8 +676,8 @@
     {
      "rank": 10,
      "name": "FC Halifax Town",
-     "played": 21,
-     "points": 32
+     "played": 22,
+     "points": 35
     },
     {
      "rank": 11,
@@ -730,13 +730,13 @@
     {
      "rank": 19,
      "name": "Wealdstone",
-     "played": 22,
-     "points": 26
+     "played": 23,
+     "points": 27
     },
     {
      "rank": 20,
      "name": "Solihull Moors",
-     "played": 22,
+     "played": 23,
      "points": 25
     },
     {
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-20T11:36:07.793Z",
+   "checked": "2026-12-20T16:46:43.745Z",
    "changed": "2026-12-19T20:51:23.305Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-20T11:36:08.502Z",
+   "checked": "2026-12-20T16:46:44.406Z",
    "changed": "2026-12-19T16:29:10.673Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,13 +924,13 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-20T11:36:09.164Z",
+   "checked": "2026-12-20T16:46:45.090Z",
    "changed": "2026-12-19T20:51:24.607Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "19/12/2026 16:58",
+   "sourceUpdated": "20/12/2026 15:31",
    "teams": [
     {
      "rank": 1,
