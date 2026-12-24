@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:37:53.497Z",
+ "updated": "2026-12-24T01:07:59.881Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-23T18:37:48.688Z",
+   "checked": "2026-12-24T01:07:55.469Z",
    "changed": "2026-12-21T22:21:24.772Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-23T18:37:49.451Z",
+   "checked": "2026-12-24T01:07:55.936Z",
    "changed": "2026-12-19T20:51:21.451Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-23T18:37:49.973Z",
+   "checked": "2026-12-24T01:07:56.386Z",
    "changed": "2026-12-23T00:59:28.363Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-23T18:37:50.579Z",
+   "checked": "2026-12-24T01:07:56.835Z",
    "changed": "2026-12-20T16:46:42.875Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-23T18:37:51.167Z",
+   "checked": "2026-12-24T01:07:57.276Z",
    "changed": "2026-12-20T21:02:58.091Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,8 +768,8 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-23T18:37:51.694Z",
-   "changed": "2026-12-19T20:51:23.305Z",
+   "checked": "2026-12-24T01:07:57.745Z",
+   "changed": "2026-12-24T01:07:57.745Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
    "latestMatch": null,
@@ -803,8 +803,8 @@
     {
      "rank": 5,
      "name": "Inverness Caledonian Thistle",
-     "played": 19,
-     "points": 27
+     "played": 20,
+     "points": 30
     },
     {
      "rank": 6,
@@ -814,20 +814,20 @@
     },
     {
      "rank": 7,
-     "name": "Arbroath",
+     "name": "Ayr United",
      "played": 19,
-     "points": 23
+     "points": 25
     },
     {
      "rank": 8,
-     "name": "Ayr United",
-     "played": 18,
-     "points": 22
+     "name": "Arbroath",
+     "played": 20,
+     "points": 23
     },
     {
      "rank": 9,
      "name": "Greenock Morton",
-     "played": 18,
+     "played": 19,
      "points": 16
     },
     {
@@ -841,20 +841,20 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-23T18:37:52.423Z",
-   "changed": "2026-12-19T16:29:10.673Z",
+   "checked": "2026-12-24T01:07:58.711Z",
+   "changed": "2026-12-24T01:07:58.711Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "21/12/2026 13:52",
+   "sourceUpdated": "23/12/2026 21:34",
    "teams": [
     {
      "rank": 1,
      "name": "Ross County",
-     "played": 19,
+     "played": 20,
      "gd": 50,
-     "points": 53
+     "points": 54
     },
     {
      "rank": 2,
@@ -879,31 +879,31 @@
     },
     {
      "rank": 5,
+     "name": "Montrose",
+     "played": 20,
+     "gd": -14,
+     "points": 23
+    },
+    {
+     "rank": 6,
      "name": "Cove Rangers",
      "played": 19,
      "gd": 0,
      "points": 22
     },
     {
-     "rank": 6,
-     "name": "Montrose",
-     "played": 19,
-     "gd": -14,
-     "points": 22
+     "rank": 7,
+     "name": "East Fife",
+     "played": 20,
+     "gd": -13,
+     "points": 21
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Peterhead",
      "played": 19,
      "gd": -13,
      "points": 20
-    },
-    {
-     "rank": 8,
-     "name": "East Fife",
-     "played": 19,
-     "gd": -14,
-     "points": 18
     },
     {
      "rank": 9,
@@ -915,8 +915,8 @@
     {
      "rank": 10,
      "name": "Alloa Athletic",
-     "played": 19,
-     "gd": -14,
+     "played": 20,
+     "gd": -15,
      "points": 13
     }
    ]
@@ -924,13 +924,13 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-23T18:37:53.100Z",
-   "changed": "2026-12-19T20:51:24.607Z",
+   "checked": "2026-12-24T01:07:59.426Z",
+   "changed": "2026-12-24T01:07:59.426Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "23/12/2026 09:47",
+   "sourceUpdated": "23/12/2026 21:36",
    "teams": [
     {
      "rank": 1,
@@ -942,15 +942,15 @@
     {
      "rank": 2,
      "name": "Stranraer",
-     "played": 17,
-     "gd": 28,
+     "played": 18,
+     "gd": 26,
      "points": 39
     },
     {
      "rank": 3,
      "name": "Elgin City",
-     "played": 18,
-     "gd": 6,
+     "played": 19,
+     "gd": 2,
      "points": 26
     },
     {
@@ -983,24 +983,24 @@
     },
     {
      "rank": 8,
+     "name": "Annan Athletic",
+     "played": 19,
+     "gd": -6,
+     "points": 19
+    },
+    {
+     "rank": 9,
+     "name": "Forfar Athletic",
+     "played": 18,
+     "gd": -11,
+     "points": 19
+    },
+    {
+     "rank": 10,
      "name": "Stirling Albion",
      "played": 18,
      "gd": -15,
      "points": 18
-    },
-    {
-     "rank": 9,
-     "name": "Annan Athletic",
-     "played": 18,
-     "gd": -8,
-     "points": 16
-    },
-    {
-     "rank": 10,
-     "name": "Forfar Athletic",
-     "played": 17,
-     "gd": -15,
-     "points": 16
     }
    ]
   }
