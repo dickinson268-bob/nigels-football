@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:16:46.843Z",
+ "updated": "2026-12-26T21:21:24.606Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-26T17:16:43.246Z",
-   "changed": "2026-12-26T17:16:43.246Z",
+   "checked": "2026-12-26T21:21:20.810Z",
+   "changed": "2026-12-26T21:21:20.810Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -36,8 +36,8 @@
     {
      "rank": 4,
      "name": "Liverpool",
-     "played": 16,
-     "points": 29
+     "played": 17,
+     "points": 30
     },
     {
      "rank": 5,
@@ -59,15 +59,15 @@
     },
     {
      "rank": 8,
-     "name": "Newcastle United",
-     "played": 16,
+     "name": "Hull City",
+     "played": 17,
      "points": 25
     },
     {
      "rank": 9,
-     "name": "Hull City",
+     "name": "Newcastle United",
      "played": 16,
-     "points": 24
+     "points": 25
     },
     {
      "rank": 10,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-26T17:16:43.658Z",
+   "checked": "2026-12-26T21:21:21.278Z",
    "changed": "2026-12-26T17:16:43.658Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-26T17:16:44.062Z",
+   "checked": "2026-12-26T21:21:21.722Z",
    "changed": "2026-12-26T17:16:44.062Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,8 +454,8 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-26T17:16:44.482Z",
-   "changed": "2026-12-26T17:16:44.482Z",
+   "checked": "2026-12-26T21:21:22.209Z",
+   "changed": "2026-12-26T21:21:22.209Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
    "latestMatch": null,
@@ -506,15 +506,15 @@
     },
     {
      "rank": 8,
-     "name": "Gillingham",
+     "name": "Fleetwood Town",
      "played": 21,
      "points": 31
     },
     {
      "rank": 9,
-     "name": "Fleetwood Town",
-     "played": 20,
-     "points": 30
+     "name": "Gillingham",
+     "played": 21,
+     "points": 31
     },
     {
      "rank": 10,
@@ -524,20 +524,20 @@
     },
     {
      "rank": 11,
+     "name": "Crewe Alexandra",
+     "played": 21,
+     "points": 29
+    },
+    {
+     "rank": 12,
      "name": "Newport County",
      "played": 21,
      "points": 28
     },
     {
-     "rank": 12,
+     "rank": 13,
      "name": "Exeter City",
      "played": 21,
-     "points": 28
-    },
-    {
-     "rank": 13,
-     "name": "Crewe Alexandra",
-     "played": 20,
      "points": 28
     },
     {
@@ -554,14 +554,14 @@
     },
     {
      "rank": 16,
-     "name": "Oldham Athletic",
+     "name": "Rochdale",
      "played": 21,
-     "points": 24
+     "points": 27
     },
     {
      "rank": 17,
-     "name": "Rochdale",
-     "played": 20,
+     "name": "Oldham Athletic",
+     "played": 21,
      "points": 24
     },
     {
@@ -603,7 +603,7 @@
     {
      "rank": 24,
      "name": "Rotherham United",
-     "played": 19,
+     "played": 20,
      "points": 16
     }
    ]
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-26T17:16:44.921Z",
+   "checked": "2026-12-26T21:21:22.627Z",
    "changed": "2026-12-26T17:16:44.921Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-26T17:16:45.325Z",
+   "checked": "2026-12-26T21:21:23.009Z",
    "changed": "2026-12-26T17:16:45.325Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-26T17:16:45.935Z",
+   "checked": "2026-12-26T21:21:23.599Z",
    "changed": "2026-12-26T17:16:45.935Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-26T17:16:46.505Z",
+   "checked": "2026-12-26T21:21:24.177Z",
    "changed": "2026-12-26T17:16:46.505Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
