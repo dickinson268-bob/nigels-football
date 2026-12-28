@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:48:51.277Z",
+ "updated": "2026-12-28T21:57:11.262Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-28T10:48:47.139Z",
+   "checked": "2026-12-28T21:57:06.989Z",
    "changed": "2026-12-28T00:33:01.863Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-28T10:48:47.579Z",
+   "checked": "2026-12-28T21:57:07.431Z",
    "changed": "2026-12-26T17:16:43.658Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-28T10:48:48.121Z",
+   "checked": "2026-12-28T21:57:07.909Z",
    "changed": "2026-12-26T17:16:44.062Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-28T10:48:48.568Z",
+   "checked": "2026-12-28T21:57:08.397Z",
    "changed": "2026-12-26T21:21:22.209Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,8 +611,8 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-28T10:48:49.008Z",
-   "changed": "2026-12-26T17:16:44.921Z",
+   "checked": "2026-12-28T21:57:08.908Z",
+   "changed": "2026-12-28T21:57:08.908Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
    "latestMatch": null,
@@ -622,109 +622,109 @@
     {
      "rank": 1,
      "name": "Boreham Wood",
-     "played": 23,
-     "points": 56
+     "played": 24,
+     "points": 59
     },
     {
      "rank": 2,
      "name": "Southend United",
-     "played": 24,
-     "points": 45
+     "played": 25,
+     "points": 48
     },
     {
      "rank": 3,
      "name": "Carlisle United",
-     "played": 23,
+     "played": 24,
      "points": 44
     },
     {
      "rank": 4,
      "name": "Yeovil Town",
-     "played": 23,
+     "played": 24,
      "points": 42
     },
     {
      "rank": 5,
+     "name": "Worthing",
+     "played": 25,
+     "points": 42
+    },
+    {
+     "rank": 6,
+     "name": "AFC Fylde",
+     "played": 23,
+     "points": 42
+    },
+    {
+     "rank": 7,
      "name": "Harrogate Town",
      "played": 23,
      "points": 40
     },
     {
-     "rank": 6,
-     "name": "Worthing",
-     "played": 24,
-     "points": 39
+     "rank": 8,
+     "name": "Altrincham",
+     "played": 25,
+     "points": 40
     },
     {
-     "rank": 7,
-     "name": "AFC Fylde",
+     "rank": 9,
+     "name": "Barrow",
      "played": 22,
      "points": 39
     },
     {
-     "rank": 8,
-     "name": "Altrincham",
-     "played": 24,
-     "points": 39
-    },
-    {
-     "rank": 9,
-     "name": "FC Halifax Town",
-     "played": 23,
-     "points": 38
-    },
-    {
      "rank": 10,
-     "name": "Barrow",
-     "played": 21,
+     "name": "FC Halifax Town",
+     "played": 24,
      "points": 38
     },
     {
      "rank": 11,
      "name": "Woking",
-     "played": 23,
-     "points": 33
+     "played": 24,
+     "points": 36
     },
     {
      "rank": 12,
+     "name": "Hartlepool United",
+     "played": 25,
+     "points": 33
+    },
+    {
+     "rank": 13,
+     "name": "Kidderminster Harriers",
+     "played": 24,
+     "points": 32
+    },
+    {
+     "rank": 14,
      "name": "Eastleigh",
      "played": 24,
      "points": 31
     },
     {
-     "rank": 13,
+     "rank": 15,
      "name": "Forest Green Rovers",
      "played": 21,
      "points": 30
     },
     {
-     "rank": 14,
-     "name": "Hartlepool United",
-     "played": 24,
-     "points": 30
-    },
-    {
-     "rank": 15,
-     "name": "Aldershot Town",
-     "played": 24,
-     "points": 30
-    },
-    {
      "rank": 16,
-     "name": "Kidderminster Harriers",
-     "played": 23,
-     "points": 29
+     "name": "Aldershot Town",
+     "played": 25,
+     "points": 30
     },
     {
      "rank": 17,
      "name": "Sutton United",
-     "played": 23,
+     "played": 24,
      "points": 29
     },
     {
      "rank": 18,
      "name": "AFC Hornchurch",
-     "played": 24,
+     "played": 25,
      "points": 29
     },
     {
@@ -742,25 +742,25 @@
     {
      "rank": 21,
      "name": "Tamworth",
-     "played": 23,
+     "played": 24,
      "points": 22
     },
     {
      "rank": 22,
+     "name": "Scunthorpe United",
+     "played": 23,
+     "points": 18
+    },
+    {
+     "rank": 23,
      "name": "Boston United",
      "played": 24,
      "points": 18
     },
     {
-     "rank": 23,
-     "name": "Scunthorpe United",
-     "played": 22,
-     "points": 15
-    },
-    {
      "rank": 24,
      "name": "Gateshead",
-     "played": 23,
+     "played": 24,
      "points": 11
     }
    ]
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-28T10:48:49.448Z",
+   "checked": "2026-12-28T21:57:09.448Z",
    "changed": "2026-12-26T17:16:45.325Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-28T10:48:50.209Z",
+   "checked": "2026-12-28T21:57:10.204Z",
    "changed": "2026-12-26T17:16:45.935Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-28T10:48:50.906Z",
+   "checked": "2026-12-28T21:57:10.865Z",
    "changed": "2026-12-26T17:16:46.505Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
