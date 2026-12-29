@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:29:49.984Z",
+ "updated": "2026-12-29T21:42:53.051Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,8 +7,8 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-29T14:29:46.000Z",
-   "changed": "2026-12-28T00:33:01.863Z",
+   "checked": "2026-12-29T21:42:49.474Z",
+   "changed": "2026-12-29T21:42:49.475Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
    "latestMatch": null,
@@ -23,33 +23,33 @@
     },
     {
      "rank": 2,
+     "name": "Brighton & Hove Albion",
+     "played": 18,
+     "points": 34
+    },
+    {
+     "rank": 3,
      "name": "Manchester City",
      "played": 17,
      "points": 34
     },
     {
-     "rank": 3,
-     "name": "Brighton & Hove Albion",
-     "played": 17,
-     "points": 33
+     "rank": 4,
+     "name": "Leeds United",
+     "played": 18,
+     "points": 30
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Liverpool",
      "played": 17,
      "points": 30
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Aston Villa",
      "played": 17,
      "points": 28
-    },
-    {
-     "rank": 6,
-     "name": "Leeds United",
-     "played": 17,
-     "points": 27
     },
     {
      "rank": 7,
@@ -65,21 +65,21 @@
     },
     {
      "rank": 9,
-     "name": "Hull City",
-     "played": 17,
-     "points": 25
-    },
-    {
-     "rank": 10,
      "name": "Newcastle United",
      "played": 17,
      "points": 25
     },
     {
+     "rank": 10,
+     "name": "Hull City",
+     "played": 18,
+     "points": 25
+    },
+    {
      "rank": 11,
      "name": "Tottenham Hotspur",
-     "played": 17,
-     "points": 23
+     "played": 18,
+     "points": 24
     },
     {
      "rank": 12,
@@ -140,8 +140,8 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-29T14:29:46.439Z",
-   "changed": "2026-12-26T17:16:43.658Z",
+   "checked": "2026-12-29T21:42:49.914Z",
+   "changed": "2026-12-29T21:42:49.914Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
    "latestMatch": null,
@@ -151,14 +151,14 @@
     {
      "rank": 1,
      "name": "Middlesbrough",
-     "played": 23,
-     "points": 45
+     "played": 24,
+     "points": 48
     },
     {
      "rank": 2,
      "name": "Wolverhampton Wanderers",
-     "played": 23,
-     "points": 43
+     "played": 24,
+     "points": 44
     },
     {
      "rank": 3,
@@ -180,39 +180,39 @@
     },
     {
      "rank": 6,
+     "name": "Norwich City",
+     "played": 24,
+     "points": 36
+    },
+    {
+     "rank": 7,
+     "name": "Sheffield United",
+     "played": 24,
+     "points": 36
+    },
+    {
+     "rank": 8,
      "name": "Swansea City",
      "played": 23,
      "points": 36
     },
     {
-     "rank": 7,
+     "rank": 9,
      "name": "West Ham United",
      "played": 23,
      "points": 35
     },
     {
-     "rank": 8,
+     "rank": 10,
      "name": "Southampton",
      "played": 23,
      "points": 35
     },
     {
-     "rank": 9,
-     "name": "Sheffield United",
-     "played": 23,
-     "points": 35
-    },
-    {
-     "rank": 10,
-     "name": "Wrexham",
-     "played": 23,
-     "points": 35
-    },
-    {
      "rank": 11,
-     "name": "Norwich City",
-     "played": 23,
-     "points": 33
+     "name": "Wrexham",
+     "played": 24,
+     "points": 35
     },
     {
      "rank": 12,
@@ -223,20 +223,20 @@
     {
      "rank": 13,
      "name": "Bolton Wanderers",
-     "played": 23,
+     "played": 24,
      "points": 33
     },
     {
      "rank": 14,
-     "name": "Portsmouth",
-     "played": 23,
-     "points": 30
+     "name": "Blackburn Rovers",
+     "played": 24,
+     "points": 32
     },
     {
      "rank": 15,
-     "name": "Blackburn Rovers",
+     "name": "Portsmouth",
      "played": 23,
-     "points": 29
+     "points": 30
     },
     {
      "rank": 16,
@@ -247,7 +247,7 @@
     {
      "rank": 17,
      "name": "Charlton Athletic",
-     "played": 23,
+     "played": 24,
      "points": 28
     },
     {
@@ -265,14 +265,14 @@
     {
      "rank": 20,
      "name": "Watford",
-     "played": 23,
-     "points": 21
+     "played": 24,
+     "points": 22
     },
     {
      "rank": 21,
      "name": "Derby County",
-     "played": 23,
-     "points": 20
+     "played": 24,
+     "points": 21
     },
     {
      "rank": 22,
@@ -297,8 +297,8 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-29T14:29:46.867Z",
-   "changed": "2026-12-26T17:16:44.062Z",
+   "checked": "2026-12-29T21:42:50.326Z",
+   "changed": "2026-12-29T21:42:50.326Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
    "latestMatch": null,
@@ -325,39 +325,39 @@
     },
     {
      "rank": 4,
+     "name": "Bradford City",
+     "played": 21,
+     "points": 37
+    },
+    {
+     "rank": 5,
      "name": "Luton Town",
      "played": 20,
      "points": 35
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Reading",
      "played": 21,
      "points": 34
     },
     {
-     "rank": 6,
-     "name": "Bradford City",
-     "played": 20,
+     "rank": 7,
+     "name": "Milton Keynes Dons",
+     "played": 22,
      "points": 34
     },
     {
-     "rank": 7,
-     "name": "Leicester City",
-     "played": 20,
-     "points": 32
-    },
-    {
      "rank": 8,
-     "name": "Milton Keynes Dons",
+     "name": "Cambridge United",
      "played": 21,
-     "points": 31
+     "points": 33
     },
     {
      "rank": 9,
-     "name": "Cambridge United",
+     "name": "Leicester City",
      "played": 20,
-     "points": 30
+     "points": 32
     },
     {
      "rank": 10,
@@ -367,15 +367,15 @@
     },
     {
      "rank": 11,
-     "name": "Plymouth Argyle",
-     "played": 21,
+     "name": "Notts County",
+     "played": 20,
      "points": 29
     },
     {
      "rank": 12,
-     "name": "Notts County",
-     "played": 19,
-     "points": 28
+     "name": "Plymouth Argyle",
+     "played": 22,
+     "points": 29
     },
     {
      "rank": 13,
@@ -385,37 +385,37 @@
     },
     {
      "rank": 14,
-     "name": "Doncaster Rovers",
-     "played": 20,
-     "points": 26
+     "name": "Wycombe Wanderers",
+     "played": 21,
+     "points": 27
     },
     {
      "rank": 15,
+     "name": "Doncaster Rovers",
+     "played": 21,
+     "points": 26
+    },
+    {
+     "rank": 16,
      "name": "Burton Albion",
      "played": 21,
      "points": 25
     },
     {
-     "rank": 16,
-     "name": "Wycombe Wanderers",
-     "played": 20,
+     "rank": 17,
+     "name": "Wigan Athletic",
+     "played": 22,
      "points": 24
     },
     {
-     "rank": 17,
-     "name": "Wigan Athletic",
-     "played": 21,
-     "points": 23
-    },
-    {
      "rank": 18,
-     "name": "Stevenage",
-     "played": 19,
+     "name": "Mansfield Town",
+     "played": 20,
      "points": 22
     },
     {
      "rank": 19,
-     "name": "Mansfield Town",
+     "name": "Stevenage",
      "played": 20,
      "points": 22
     },
@@ -434,7 +434,7 @@
     {
      "rank": 22,
      "name": "Blackpool",
-     "played": 20,
+     "played": 21,
      "points": 15
     },
     {
@@ -454,8 +454,8 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-29T14:29:47.319Z",
-   "changed": "2026-12-26T21:21:22.209Z",
+   "checked": "2026-12-29T21:42:50.708Z",
+   "changed": "2026-12-29T21:42:50.708Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
    "latestMatch": null,
@@ -465,14 +465,14 @@
     {
      "rank": 1,
      "name": "Barnet",
-     "played": 20,
+     "played": 21,
      "points": 40
     },
     {
      "rank": 2,
      "name": "Salford City",
-     "played": 21,
-     "points": 38
+     "played": 22,
+     "points": 39
     },
     {
      "rank": 3,
@@ -482,57 +482,57 @@
     },
     {
      "rank": 4,
-     "name": "Tranmere Rovers",
-     "played": 21,
+     "name": "Grimsby Town",
+     "played": 22,
      "points": 35
     },
     {
      "rank": 5,
+     "name": "Tranmere Rovers",
+     "played": 22,
+     "points": 35
+    },
+    {
+     "rank": 6,
+     "name": "Gillingham",
+     "played": 22,
+     "points": 34
+    },
+    {
+     "rank": 7,
      "name": "Walsall",
      "played": 20,
      "points": 33
     },
     {
-     "rank": 6,
-     "name": "Grimsby Town",
-     "played": 21,
-     "points": 32
-    },
-    {
-     "rank": 7,
+     "rank": 8,
      "name": "Port Vale",
      "played": 21,
      "points": 32
     },
     {
-     "rank": 8,
+     "rank": 9,
+     "name": "Crewe Alexandra",
+     "played": 22,
+     "points": 32
+    },
+    {
+     "rank": 10,
      "name": "Fleetwood Town",
      "played": 21,
      "points": 31
     },
     {
-     "rank": 9,
-     "name": "Gillingham",
-     "played": 21,
-     "points": 31
-    },
-    {
-     "rank": 10,
+     "rank": 11,
      "name": "York City",
      "played": 21,
      "points": 30
     },
     {
-     "rank": 11,
-     "name": "Crewe Alexandra",
-     "played": 21,
-     "points": 29
-    },
-    {
      "rank": 12,
      "name": "Newport County",
-     "played": 21,
-     "points": 28
+     "played": 22,
+     "points": 29
     },
     {
      "rank": 13,
@@ -548,39 +548,39 @@
     },
     {
      "rank": 15,
+     "name": "Rochdale",
+     "played": 22,
+     "points": 28
+    },
+    {
+     "rank": 16,
      "name": "Accrington Stanley",
      "played": 21,
      "points": 27
     },
     {
-     "rank": 16,
-     "name": "Rochdale",
-     "played": 21,
-     "points": 27
-    },
-    {
      "rank": 17,
-     "name": "Oldham Athletic",
-     "played": 21,
-     "points": 24
+     "name": "Shrewsbury Town",
+     "played": 22,
+     "points": 25
     },
     {
      "rank": 18,
-     "name": "Shrewsbury Town",
-     "played": 21,
+     "name": "Oldham Athletic",
+     "played": 22,
      "points": 24
     },
     {
      "rank": 19,
-     "name": "Swindon Town",
-     "played": 21,
-     "points": 23
+     "name": "Colchester United",
+     "played": 22,
+     "points": 24
     },
     {
      "rank": 20,
-     "name": "Colchester United",
+     "name": "Swindon Town",
      "played": 21,
-     "points": 21
+     "points": 23
     },
     {
      "rank": 21,
@@ -597,7 +597,7 @@
     {
      "rank": 23,
      "name": "Crawley Town",
-     "played": 20,
+     "played": 21,
      "points": 19
     },
     {
@@ -611,8 +611,8 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-29T14:29:47.802Z",
-   "changed": "2026-12-28T21:57:08.908Z",
+   "checked": "2026-12-29T21:42:51.123Z",
+   "changed": "2026-12-29T21:42:51.123Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
    "latestMatch": null,
@@ -687,27 +687,27 @@
     },
     {
      "rank": 12,
+     "name": "Forest Green Rovers",
+     "played": 22,
+     "points": 33
+    },
+    {
+     "rank": 13,
      "name": "Hartlepool United",
      "played": 25,
      "points": 33
     },
     {
-     "rank": 13,
+     "rank": 14,
      "name": "Kidderminster Harriers",
      "played": 24,
      "points": 32
     },
     {
-     "rank": 14,
-     "name": "Eastleigh",
-     "played": 24,
-     "points": 31
-    },
-    {
      "rank": 15,
-     "name": "Forest Green Rovers",
-     "played": 21,
-     "points": 30
+     "name": "Eastleigh",
+     "played": 25,
+     "points": 32
     },
     {
      "rank": 16,
@@ -717,26 +717,26 @@
     },
     {
      "rank": 17,
+     "name": "Wealdstone",
+     "played": 25,
+     "points": 29
+    },
+    {
+     "rank": 18,
      "name": "Sutton United",
      "played": 24,
      "points": 29
     },
     {
-     "rank": 18,
+     "rank": 19,
      "name": "AFC Hornchurch",
      "played": 25,
      "points": 29
     },
     {
-     "rank": 19,
-     "name": "Wealdstone",
-     "played": 24,
-     "points": 28
-    },
-    {
      "rank": 20,
      "name": "Solihull Moors",
-     "played": 24,
+     "played": 25,
      "points": 28
     },
     {
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-29T14:29:48.274Z",
+   "checked": "2026-12-29T21:42:51.531Z",
    "changed": "2026-12-26T17:16:45.325Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,13 +841,13 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-29T14:29:48.967Z",
+   "checked": "2026-12-29T21:42:52.130Z",
    "changed": "2026-12-26T17:16:45.935Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
    "latestMatch": null,
    "lastFixture": null,
-   "sourceUpdated": "27/12/2026 20:54",
+   "sourceUpdated": "29/12/2026 14:42",
    "teams": [
     {
      "rank": 1,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-29T14:29:49.615Z",
+   "checked": "2026-12-29T21:42:52.702Z",
    "changed": "2026-12-26T17:16:46.505Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
