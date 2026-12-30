@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:51:17.070Z",
+ "updated": "2026-12-30T13:38:01.586Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2026-12-30T04:51:12.853Z",
+   "checked": "2026-12-30T13:37:57.812Z",
    "changed": "2026-12-30T04:51:12.854Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,7 +140,7 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2026-12-30T04:51:13.248Z",
+   "checked": "2026-12-30T13:37:58.231Z",
    "changed": "2026-12-30T04:51:13.248Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2026-12-30T04:51:13.672Z",
+   "checked": "2026-12-30T13:37:58.620Z",
    "changed": "2026-12-30T04:51:13.672Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2026-12-30T04:51:14.099Z",
+   "checked": "2026-12-30T13:37:58.993Z",
    "changed": "2026-12-30T04:51:14.099Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2026-12-30T04:51:14.533Z",
+   "checked": "2026-12-30T13:37:59.378Z",
    "changed": "2026-12-30T04:51:14.533Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2026-12-30T04:51:15.280Z",
+   "checked": "2026-12-30T13:37:59.774Z",
    "changed": "2026-12-26T17:16:45.325Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2026-12-30T04:51:16.032Z",
+   "checked": "2026-12-30T13:38:00.694Z",
    "changed": "2026-12-26T17:16:45.935Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2026-12-30T04:51:16.709Z",
+   "checked": "2026-12-30T13:38:01.244Z",
    "changed": "2026-12-26T17:16:46.505Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
