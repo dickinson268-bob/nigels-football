@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:16:06.227Z",
+ "updated": "2027-01-01T14:28:06.659Z",
  "source": "mixed",
  "season": 2026,
  "failed": [],
@@ -7,7 +7,7 @@
   "eng_premier": {
    "name": "England Premier League",
    "source": "espn",
-   "checked": "2027-01-01T05:16:02.291Z",
+   "checked": "2027-01-01T14:28:00.927Z",
    "changed": "2026-12-31T04:55:26.290Z",
    "watchingSince": "2026-08-21T08:52:26.895Z",
    "lastModified": null,
@@ -140,8 +140,8 @@
   "eng_championship": {
    "name": "England Championship",
    "source": "espn",
-   "checked": "2027-01-01T05:16:02.707Z",
-   "changed": "2026-12-30T04:51:13.248Z",
+   "checked": "2027-01-01T14:28:02.141Z",
+   "changed": "2027-01-01T14:28:02.141Z",
    "watchingSince": "2026-08-21T08:52:27.286Z",
    "lastModified": null,
    "latestMatch": null,
@@ -163,7 +163,7 @@
     {
      "rank": 3,
      "name": "Wolverhampton Wanderers",
-     "played": 24,
+     "played": 25,
      "points": 44
     },
     {
@@ -222,27 +222,27 @@
     },
     {
      "rank": 13,
+     "name": "Millwall",
+     "played": 25,
+     "points": 33
+    },
+    {
+     "rank": 14,
      "name": "Bolton Wanderers",
      "played": 24,
      "points": 33
     },
     {
-     "rank": 14,
+     "rank": 15,
      "name": "Blackburn Rovers",
      "played": 24,
      "points": 32
     },
     {
-     "rank": 15,
+     "rank": 16,
      "name": "Cardiff City",
      "played": 24,
      "points": 31
-    },
-    {
-     "rank": 16,
-     "name": "Millwall",
-     "played": 24,
-     "points": 30
     },
     {
      "rank": 17,
@@ -297,7 +297,7 @@
   "eng_league_one": {
    "name": "England League One",
    "source": "espn",
-   "checked": "2027-01-01T05:16:03.153Z",
+   "checked": "2027-01-01T14:28:02.526Z",
    "changed": "2026-12-30T04:51:13.672Z",
    "watchingSince": "2026-08-21T08:52:28.014Z",
    "lastModified": null,
@@ -454,7 +454,7 @@
   "eng_league_two": {
    "name": "England League Two",
    "source": "espn",
-   "checked": "2027-01-01T05:16:03.625Z",
+   "checked": "2027-01-01T14:28:03.165Z",
    "changed": "2026-12-30T04:51:14.099Z",
    "watchingSince": "2026-08-21T08:52:28.398Z",
    "lastModified": null,
@@ -611,7 +611,7 @@
   "eng_national": {
    "name": "England National League",
    "source": "espn",
-   "checked": "2027-01-01T05:16:04.094Z",
+   "checked": "2027-01-01T14:28:03.590Z",
    "changed": "2026-12-30T04:51:14.533Z",
    "watchingSince": "2026-08-21T08:52:28.932Z",
    "lastModified": null,
@@ -768,7 +768,7 @@
   "sco_championship": {
    "name": "Scotland Championship",
    "source": "espn",
-   "checked": "2027-01-01T05:16:04.548Z",
+   "checked": "2027-01-01T14:28:04.741Z",
    "changed": "2026-12-26T17:16:45.325Z",
    "watchingSince": "2026-08-21T08:52:29.373Z",
    "lastModified": null,
@@ -841,7 +841,7 @@
   "sco_league_one": {
    "name": "Scotland League One",
    "source": "spfl",
-   "checked": "2027-01-01T05:16:05.243Z",
+   "checked": "2027-01-01T14:28:05.440Z",
    "changed": "2026-12-26T17:16:45.935Z",
    "watchingSince": "2026-08-21T08:52:30.526Z",
    "lastModified": null,
@@ -924,7 +924,7 @@
   "sco_league_two": {
    "name": "Scotland League Two",
    "source": "spfl",
-   "checked": "2027-01-01T05:16:05.863Z",
+   "checked": "2027-01-01T14:28:06.102Z",
    "changed": "2026-12-26T17:16:46.505Z",
    "watchingSince": "2026-08-21T08:52:31.138Z",
    "lastModified": null,
